@@ -40,9 +40,9 @@ p{margin:0;max-width:420px;line-height:1.7}
 .bn{position:absolute;width:64px;height:80px;border:0;padding:0;border-radius:50% 50% 47% 47%;background:radial-gradient(circle at 32% 26%,#fff9,transparent 38%),var(--c);box-shadow:inset -6px -8px 14px #0006,0 0 14px var(--g);animation:fl 2.2s ease-in-out infinite alternate;cursor:pointer}
 .bn:after{content:'';position:absolute;left:50%;top:100%;width:1px;height:60px;background:#d4a03a99}
 .bn.pop{animation:pp .25s forwards;pointer-events:none}@keyframes pp{to{transform:scale(1.8);opacity:0}}
-.pl{background:#f6f1e4;padding:12px 12px 52px;width:min(78vw,300px);box-shadow:0 14px 34px #000,0 0 28px #d4a03a44;transform:rotate(-2.5deg);position:relative;animation:sl .6s;touch-action:pan-y;color:#2a2112}
+.pl{background:#f6f1e4;padding:12px 12px 10px;width:min(78vw,300px);box-shadow:0 14px 34px #000,0 0 28px #d4a03a44;transform:rotate(-2.5deg);position:relative;animation:sl .6s;touch-action:pan-y;color:#2a2112}
 .pl img{width:100%;aspect-ratio:1;object-fit:cover;display:block;pointer-events:none}
-.pl .cap{position:absolute;left:10px;right:10px;bottom:10px;font:600 21px 'Dancing Script','Hind Siliguri',cursive;color:#3a2a0e}
+.pl .cap{margin-top:8px;min-height:34px;text-align:center;overflow-wrap:anywhere;font:600 21px/1.45 'Dancing Script','Hind Siliguri',cursive;color:#3a2a0e}
 @keyframes sl{from{transform:translateX(70px) rotate(4deg);opacity:0}}
 .nv button{margin:0 14px;font-size:24px;padding:4px 18px}.nv{display:flex;align-items:center;justify-content:center;gap:4px;color:#d4a03a}
 .par{width:min(88vw,400px);padding:26px 22px;border-radius:6px;background:linear-gradient(#f8ecc8,#ecd39b);border:3px double #b8860b;box-shadow:0 0 30px #d4a03a66,inset 0 0 40px #b8860b55;color:#3a2a0e;font:600 22px/1.7 'Dancing Script','Hind Siliguri',cursive;white-space:pre-wrap;text-align:left}
@@ -97,7 +97,7 @@ function s5(){scene('<h2>A Wish for You</h2><div class="par" id="pw"></div>');va
 function s6(){scene('<h2>Make a Wish</h2><p>Close your eyes and tap the star.</p><div class="im a-star star" id="sr"></div><p class="hand" id="sm"></p>');el('sr').onclick=function(){this.onclick=null;boom(innerWidth/2,innerHeight/2,90);tone(988,.8,.12);tone(1319,.8,.08);el('sm').textContent='May your wishes find their way to reality.';btn('A LITTLE SURPRISE',s7)}}
 function s7(){scene('<h2>A Little Surprise</h2><p>Tap the gift to open it.</p><div class="im a-gift gift fl" id="gf"></div>');el('gf').onclick=function(){var g=this;g.onclick=null;g.classList.add('sh');noise(.4,.2);setTimeout(function(){scene('<div class="im a-bq bq"></div><div class="par" id="sc" style="text-align:center"></div>');boom(innerWidth/2,innerHeight/3,100);rain(40);type(el('sc'),D.secretMessage,function(){btn('NEXT',s8)})},700)}}
 function s8(){scene('<p class="hand">One last thing for you...</p><div class="im a-env env fl" id="e8"></div><p>Tap the envelope</p>');el('e8').onclick=function(){this.onclick=null;this.className='im a-open open';tone(520,.4,.1);setTimeout(function(){scene('<div class="par" id="fl"></div><div class="im a-letter lt"></div><p class="hand" id="sn"></p>');rain(50);type(el('fl'),D.finalLetter,function(){el('sn').textContent='\u2014 '+D.senderName;btn('REPLAY',s1,'bb')})},800)}}
-var API='https://script.google.com/macros/s/AKfycbxVarJ9ZX9se4i_WpjU6yH01iwjPCh0qwfd3wG3z96AYGW23G2Npzoa4q5q7NqewmrE/exec',BKASH='01766010260',PRICE='50',demo=API.indexOf('http')!==0;
+var API='PASTE_APPS_SCRIPT_URL_HERE',BKASH='01XXXXXXXXX',PRICE='50',demo=API.indexOf('http')!==0;
 function fld(n,t,ty,mx){return '<label>'+t+'</label><input name="'+n+'" type="'+(ty||'text')+'" maxlength="'+(mx||80)+'" required>'}
 function area(n,t,mx){return '<label>'+t+'</label><textarea name="'+n+'" rows="4" maxlength="'+mx+'" required></textarea>'}
 function formScene(){var h='<h2>Create Your New Year Surprise</h2><p>প্রিয় মানুষের জন্য ২০২৭-এর একটি সোনালি সারপ্রাইজ, মাত্র &#2547;'+PRICE+'।</p><form id="f" class="fm">'+fld('receiverName','যাকে পাঠাবেন তার নাম (Receiver name)')+fld('senderName','আপনার নাম (Your name)');
